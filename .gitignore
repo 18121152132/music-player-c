@@ -1,0 +1,7 @@
+*.exe
+*.obj
+*.o
+*.out
+*.pdb
+*.ilk
+tests/smoke_output.txt
