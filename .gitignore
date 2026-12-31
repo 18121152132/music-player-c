@@ -5,3 +5,4 @@
 *.pdb
 *.ilk
 tests/smoke_output.txt
+.workbuddy/
